@@ -29,7 +29,15 @@ O banner combina navegação manual, reprodução automática e controle de paus
 
 ## Migração de conteúdo
 
-A primeira etapa reuniu 50 registros de notícias com links para o arquivo original, 38 imagens da galeria e 11 marcas de parceiros. O importador permite completar os textos a partir de uma exportação do WordPress, preservando matérias já editadas no painel.
+O acervo reúne 60 notícias e 88 imagens locais. A leitura das matérias e a visualização das fotos independem do antigo WordPress.
+
+![Matéria com título, resumo e foto vertical](materia.jpg)
+
+## Administração
+
+O painel tem identidade visual própria e organiza a edição de conteúdo e o atendimento em um menu lateral.
+
+![Tela de acesso ao painel do Instituto](login.jpg)
 
 ---
 
